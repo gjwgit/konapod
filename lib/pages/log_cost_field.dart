@@ -10,9 +10,8 @@
 
 library;
 
-import 'package:flutter/material.dart';
-
 import 'package:markdown_tooltip/markdown_tooltip.dart';
+import 'package:material_ui/material_ui.dart';
 
 /// A dollar amount noted as calculated, with [tooltip] saying how, while it
 /// still shows the [calculated] value.

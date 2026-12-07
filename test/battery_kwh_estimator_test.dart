@@ -2,9 +2,8 @@
 //
 // Runs without a live Pod: pure fit arithmetic and controller behaviour.
 
-import 'package:flutter/material.dart';
-
 import 'package:flutter_test/flutter_test.dart';
+import 'package:material_ui/material_ui.dart';
 
 import 'package:konapod/models/battery_observation.dart';
 import 'package:konapod/models/log_entry.dart';

@@ -1,13 +1,13 @@
 name: konapod
 description: Hyundai Konapod – Vehicle Dashboard
 publish_to: 'none'
-version: 1.1.8+19
+version: 1.1.9+20
 
 environment:
   sdk: '>=3.3.0 <4.0.0'
 
 dependencies:
-  emacs_text_field: ^0.1.0
+  emacs_text_field: ^2.0.0
   flutter:
     sdk: flutter
   cupertino_icons: ^1.0.8
@@ -19,12 +19,13 @@ dependencies:
   http: ^1.6.0
   intl: ^0.20.2
   latlong2: ^0.9.1
-  markdown_tooltip: ^0.0.10
+  markdown_tooltip: ^1.0.0
+  material_ui: ^1.12.0
   pdf: ^3.11.1
   printing: ^5.13.1
   provider: ^6.1.5
-  solidpod: ^1.1.2
-  solidui: ^1.5.7
+  solidpod: ^2.0.0
+  solidui: ^2.0.2
   uuid: ^4.5.3
   window_manager: ^0.5.1
 

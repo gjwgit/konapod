@@ -8,9 +8,8 @@
 
 library;
 
-import 'package:flutter/material.dart';
-
 import 'package:markdown_tooltip/markdown_tooltip.dart';
+import 'package:material_ui/material_ui.dart';
 
 /// Renders a label above a narrow input field with the unit immediately
 /// to the right:

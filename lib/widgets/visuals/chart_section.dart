@@ -25,10 +25,9 @@
 
 library;
 
-import 'package:flutter/material.dart';
-
 import 'package:gap/gap.dart';
 import 'package:markdown_tooltip/markdown_tooltip.dart';
+import 'package:material_ui/material_ui.dart';
 
 // ── Chart section wrapper ─────────────────────────────────────────────────────
 

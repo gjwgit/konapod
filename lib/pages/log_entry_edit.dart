@@ -11,11 +11,11 @@
 library;
 
 import 'package:flutter/foundation.dart' show mapEquals;
-import 'package:flutter/material.dart';
 
 import 'package:emacs_text_field/emacs_text_field.dart';
 import 'package:gap/gap.dart';
 import 'package:markdown_tooltip/markdown_tooltip.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:provider/provider.dart';
 import 'package:solidui/solidui.dart';
 import 'package:uuid/uuid.dart';

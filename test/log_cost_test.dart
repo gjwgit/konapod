@@ -2,9 +2,8 @@
 //
 // Runs without a live Pod: only the charge section's form behaviour.
 
-import 'package:flutter/material.dart';
-
 import 'package:flutter_test/flutter_test.dart';
+import 'package:material_ui/material_ui.dart';
 
 import 'package:konapod/pages/log_charge_section.dart';
 
